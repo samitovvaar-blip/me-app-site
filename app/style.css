@@ -15,3 +15,5 @@ header button[data-page=settings]{width:44px;height:44px;min-width:44px;padding:
 .refresh-hint{display:none;text-align:center;padding:35px 8px 18px;font-size:12px;color:var(--muted);user-select:none}@media(pointer:coarse){.refresh-hint{display:block}}
 
 .quiz-launch{display:flex;align-items:center;gap:14px;width:100%;margin:26px 0;padding:17px;border:1px solid var(--accent);border-radius:20px;background:var(--tint);text-align:left}.quiz-launch-number{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:50%;background:var(--bg);color:var(--accent-text,var(--accent));font:25px Georgia}.quiz-launch span:nth-child(2){flex:1}.quiz-launch strong,.quiz-launch small{display:block}.quiz-launch strong{font-size:16px}.quiz-launch small{font-size:12px;margin-top:5px}.quiz-launch>span:last-child{font-size:22px;color:var(--accent-text,var(--accent))}
+
+.portrait-profile h2{margin:10px 0;font-size:33px}.portrait-section{border-top:1px solid var(--line);padding:10px 0 16px}.portrait-section h2{margin-bottom:5px}.portrait-section textarea{min-height:110px;line-height:1.55}
